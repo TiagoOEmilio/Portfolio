@@ -5,9 +5,9 @@ body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-s
 a{color:inherit;text-decoration:none}
 .nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:rgba(11,15,23,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .logo{font-family:ui-monospace,Consolas,monospace;color:var(--a);font-weight:700}
-nav a{margin-left:24px;color:var(--muted);transition:.2s}
-nav a:hover{color:var(--a)}
-.burger{display:none;background:none;border:0;color:var(--text);font-size:1.5rem;cursor:pointer}
+nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+nav a{padding:7px 16px;border:1px solid var(--line);border-radius:8px;color:var(--text);font-size:.9rem;font-weight:600;transition:.2s}
+nav a:hover{border-color:var(--a);color:var(--a);background:rgba(34,211,166,.1)}
 section{max-width:1000px;margin:0 auto;padding:90px 5%}
 .hero{min-height:100vh;display:flex;align-items:center;justify-content:space-between;gap:40px;padding-top:110px}
 .tag{font-family:ui-monospace,Consolas,monospace;color:var(--a);margin-bottom:8px}
@@ -53,11 +53,10 @@ footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid va
 .reveal{opacity:0;transform:translateY(30px);transition:.7s}
 .reveal.show{opacity:1;transform:none}
 @media(max-width:760px){
-  .burger{display:block}
-  nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;padding:10px 5% 18px;border-bottom:1px solid var(--line)}
-  nav.open{display:flex}
-  nav a{margin:10px 0}
-  .hero{flex-direction:column-reverse;text-align:center;justify-content:center}
+  .nav{flex-direction:column;gap:8px;padding:10px 4%}
+  nav{justify-content:center;gap:6px}
+  nav a{padding:5px 11px;font-size:.8rem}
+  .hero{flex-direction:column-reverse;text-align:center;justify-content:center;padding-top:150px}
   .lead{margin-inline:auto}
   .btns{justify-content:center}
   .hero-img img{width:190px;height:190px}

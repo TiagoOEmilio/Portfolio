@@ -12,11 +12,6 @@ function type() {
 }
 type();
 
-// Menu mobile
-const menu = document.getElementById("menu");
-document.getElementById("burger").onclick = () => menu.classList.toggle("open");
-menu.querySelectorAll("a").forEach(a => a.onclick = () => menu.classList.remove("open"));
-
 // Animação ao rolar
 const io = new IntersectionObserver(es => es.forEach(e => {
   if (e.isIntersecting) { e.target.classList.add("show"); io.unobserve(e.target); }
