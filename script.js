@@ -10,7 +10,7 @@ function type() {
   c += del ? -1 : 1;
   setTimeout(type, del ? 45 : 90);
 }
-type();
+if (el) type();
 
 // Animação ao rolar
 const io = new IntersectionObserver(es => es.forEach(e => {
