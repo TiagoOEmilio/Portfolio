@@ -5,44 +5,63 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Stack | Tiago Oliveira</title>
 <meta name="description" content="Tecnologias e áreas de foco de Tiago Oliveira.">
+<meta name="theme-color" content="#050d0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Grenze:wght@600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="nav">
-  <a href="index.html" class="logo">&lt;tiago/&gt;</a>
-  <nav id="menu">
-    <a href="index.html">Início</a>
-    <a href="sobre.html">Sobre</a>
-    <a href="stack.html" class="active" aria-current="page">Stack</a>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a href="index.html" class="marca">Tiago Oliveira</a>
+  <nav class="menu" aria-label="Principal">
     <a href="projetos.html">Projetos</a>
+    <a href="stack.html" aria-current="page">Stack</a>
+    <a href="sobre.html">Sobre</a>
     <a href="contato.html">Contato</a>
   </nav>
 </header>
 
-<main>
-<section id="stack" class="reveal first">
-  <h2><span>01.</span> Stack</h2>
-  <div class="chips">
-    <span>Python</span><span>Java</span><span>C++</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span>
-    <span>Linux</span><span>Git</span><span>Docker</span><span>Kubernetes</span><span>AWS</span><span>Arduino</span><span>VS Code</span>
-  </div>
-</section>
+<main id="conteudo">
+<div class="pagina">
+  <h1>Stack</h1>
+  <p class="intro">As tecnologias que uso e as áreas em que estou me aprofundando.</p>
 
-<section id="estudos" class="reveal">
-  <h2><span>02.</span> Foco em</h2>
-  <div class="grid">
-    <div class="card"><h3>🐧 Linux</h3><p>Linha de comando e administração de sistemas.</p></div>
-    <div class="card"><h3>🌐 Redes</h3><p>Fundamentos de redes.</p></div>
-    <div class="card"><h3>🛡️ Segurança Web</h3><p>Vulnerabilidades comuns e defesas.</p></div>
-    <div class="card"><h3>🎯 Pentest</h3><p>Noções básicas de segurança ofensiva.</p></div>
-    <div class="card"><h3>☁️ AWS</h3><p>Fundamentos de computação em nuvem.</p></div>
-    <div class="card"><h3>🐳 Docker</h3><p>Containers e deploy.</p></div>
-  </div>
-</section>
+  <section class="bloco">
+    <h2>Tecnologias</h2>
+    <table class="grupos">
+      <tr><th scope="row">Linguagens</th><td>Python, Java, C++, JavaScript</td></tr>
+      <tr><th scope="row">Web</th><td>HTML5, CSS3</td></tr>
+      <tr><th scope="row">Cloud e containers</th><td>AWS, Docker, Kubernetes</td></tr>
+      <tr><th scope="row">Sistema e ferramentas</th><td>Linux, Git, VS Code</td></tr>
+      <tr><th scope="row">Hardware</th><td>Arduino</td></tr>
+    </table>
+  </section>
 
+  <section class="bloco" id="estudos">
+    <h2>Foco dos estudos</h2>
+    <div class="pares">
+      <div><h3>Linux</h3><p>Linha de comando e administração de sistemas.</p></div>
+      <div><h3>Redes</h3><p>Fundamentos de redes.</p></div>
+      <div><h3>Segurança web</h3><p>Vulnerabilidades comuns e defesas.</p></div>
+      <div><h3>Pentest</h3><p>Noções básicas de segurança ofensiva.</p></div>
+      <div><h3>AWS</h3><p>Fundamentos de computação em nuvem.</p></div>
+      <div><h3>Docker</h3><p>Containers e deploy.</p></div>
+    </div>
+  </section>
+</div>
 </main>
 
-<footer>© <span id="year"></span> Tiago Oliveira · Sempre aprendendo 🚀</footer>
+<footer class="rodape">
+  <p>© <span id="year">2026</span> Tiago Oliveira. Sempre aprendendo.</p>
+  <nav aria-label="Redes e contato">
+    <a href="https://www.linkedin.com/in/tiagooemilio/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/TiagoOEmilio" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://tryhackme.com/p/tiago.o.emilio" target="_blank" rel="noopener">TryHackMe</a>
+    <a href="mailto:tiago.o.emilio@gmail.com">E-mail</a>
+  </nav>
+</footer>
 <script src="script.js"></script>
 </body>
 </html>

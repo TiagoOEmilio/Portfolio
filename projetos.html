@@ -4,50 +4,92 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Projetos | Tiago Oliveira</title>
-<meta name="description" content="Projetos de Tiago Oliveira no GitHub.">
+<meta name="description" content="Projetos de Tiago Oliveira: SentinelaLog, monitoramento de segurança em Python, e Noisy Light, semáforo acessível com Arduino.">
+<meta name="theme-color" content="#050d0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Grenze:wght@600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="nav">
-  <a href="index.html" class="logo">&lt;tiago/&gt;</a>
-  <nav id="menu">
-    <a href="index.html">Início</a>
-    <a href="sobre.html">Sobre</a>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a href="index.html" class="marca">Tiago Oliveira</a>
+  <nav class="menu" aria-label="Principal">
+    <a href="projetos.html" aria-current="page">Projetos</a>
     <a href="stack.html">Stack</a>
-    <a href="projetos.html" class="active" aria-current="page">Projetos</a>
+    <a href="sobre.html">Sobre</a>
     <a href="contato.html">Contato</a>
   </nav>
 </header>
 
-<main>
-<section id="projetos" class="reveal first">
-  <h2><span>01.</span> Projetos</h2>
-  <div class="grid projects">
-    <article class="card proj">
-      <span class="lang">Python</span>
-      <h3>Agente-ia-fp</h3>
-      <p>Projeto CRUD em Python com agente de IA.</p>
-      <a href="https://github.com/TiagoOEmilio/Agente-ia-fp" target="_blank" rel="noopener">Ver no GitHub →</a>
-    </article>
-    <article class="card proj">
-      <span class="lang">C++</span>
-      <h3>Noisy Light</h3>
-      <p>Código Arduino de um projeto de acessibilidade.</p>
-      <a href="https://github.com/TiagoOEmilio/Noisy-light" target="_blank" rel="noopener">Ver no GitHub →</a>
-    </article>
-  </div>
-  <div class="card thm">
-    <div>
-      <h3>🧠 Jornada em Segurança</h3>
-      <p>Pratico laboratórios hands-on de Linux, redes, segurança web e pentest no TryHackMe.</p>
-    </div>
-    <a class="btn" href="https://tryhackme.com/p/tiago.o.emilio" target="_blank" rel="noopener">Perfil TryHackMe</a>
-  </div>
-</section>
+<main id="conteudo">
+<div class="pagina">
+  <h1>Projetos</h1>
+  <p class="intro">O problema, as decisões e o código de cada um.</p>
 
+  <section class="bloco" id="sentinelalog">
+    <div>
+      <h2>SentinelaLog</h2>
+      <p>Python</p>
+      <div class="links"><a href="https://github.com/TiagoOEmilio/Agente-ia-fp" target="_blank" rel="noopener">Código no GitHub</a></div>
+      <div class="links"><a href="index.html#simulador">Testar o simulador</a></div>
+    </div>
+    <div>
+      <h3>O problema</h3>
+      <p>No cenário do projeto, alguém entra de madrugada na conta de um professor e apaga arquivos. A responsável pelo laboratório só descobre dois dias depois, sem saber quem foi nem de qual máquina.</p>
+      <h3>Como o risco é calculado</h3>
+      <table class="grupos">
+        <tr><th scope="row">Acesso com falha</th><td>+1 ponto</td></tr>
+        <tr><th scope="row">Fora do horário permitido</th><td>+1 ponto</td></tr>
+        <tr><th scope="row">Máquina bloqueada</th><td>+2 pontos</td></tr>
+      </table>
+      <p>Zero ponto é normal, um é suspeito, dois ou mais é crítico. O sistema mostra o motivo de cada ponto.</p>
+      <h3>Decisões de segurança</h3>
+      <ul class="lista">
+        <li>Senhas guardadas com PBKDF2-HMAC-SHA256, salt aleatório e 200 mil iterações.</li>
+        <li>O programa só acrescenta registros de acesso, sem opção de editar.</li>
+        <li>As ações do administrador também vão para o log de auditoria.</li>
+        <li>Matrículas aparecem mascaradas, e cada revelação fica registrada.</li>
+        <li>Na análise de segurança, a IA recebe os dados sem nomes nem matrículas.</li>
+      </ul>
+      <h3>O que ele ainda não detecta</h3>
+      <p>Uma senha roubada usada no horário permitido, em uma máquina comum, passa como normal. Os registros ficam em arquivos de texto, sem verificação de integridade.</p>
+    </div>
+  </section>
+
+  <section class="bloco" id="noisy-light">
+    <div>
+      <h2>Noisy Light</h2>
+      <p>C++ e Arduino</p>
+      <div class="links"><a href="https://github.com/TiagoOEmilio/Noisy-light" target="_blank" rel="noopener">Código no GitHub</a></div>
+    </div>
+    <div>
+      <h3>O problema</h3>
+      <p>Pessoas com deficiência visual precisam saber quando é seguro atravessar a rua sem depender de outra pessoa.</p>
+      <h3>A solução</h3>
+      <ul class="lista">
+        <li>Botão tátil com vibração padronizada.</li>
+        <li>Alto-falante que anuncia o estado do sinal, com identidade recifense.</li>
+        <li>Sensor de ruído que adapta o volume ao ambiente.</li>
+        <li>LEDs de alta visibilidade para quem tem baixa visão.</li>
+      </ul>
+      <h3>A equipe</h3>
+      <p>Projeto em grupo com estudantes de Ciência da Computação e Design, aplicando o conteúdo da cadeira de Sistemas Digitais.</p>
+    </div>
+  </section>
+</div>
 </main>
 
-<footer>© <span id="year"></span> Tiago Oliveira · Sempre aprendendo 🚀</footer>
+<footer class="rodape">
+  <p>© <span id="year">2026</span> Tiago Oliveira. Sempre aprendendo.</p>
+  <nav aria-label="Redes e contato">
+    <a href="https://www.linkedin.com/in/tiagooemilio/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/TiagoOEmilio" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://tryhackme.com/p/tiago.o.emilio" target="_blank" rel="noopener">TryHackMe</a>
+    <a href="mailto:tiago.o.emilio@gmail.com">E-mail</a>
+  </nav>
+</footer>
 <script src="script.js"></script>
 </body>
 </html>

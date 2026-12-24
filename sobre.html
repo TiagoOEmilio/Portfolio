@@ -5,37 +5,61 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sobre mim | Tiago Oliveira</title>
 <meta name="description" content="Sobre Tiago Oliveira, estudante de Ciência da Computação em Recife.">
+<meta name="theme-color" content="#050d0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Grenze:wght@600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="nav">
-  <a href="index.html" class="logo">&lt;tiago/&gt;</a>
-  <nav id="menu">
-    <a href="index.html">Início</a>
-    <a href="sobre.html" class="active" aria-current="page">Sobre</a>
-    <a href="stack.html">Stack</a>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a href="index.html" class="marca">Tiago Oliveira</a>
+  <nav class="menu" aria-label="Principal">
     <a href="projetos.html">Projetos</a>
+    <a href="stack.html">Stack</a>
+    <a href="sobre.html" aria-current="page">Sobre</a>
     <a href="contato.html">Contato</a>
   </nav>
 </header>
 
-<main>
-<section id="sobre" class="reveal first">
-  <h2><span>01.</span> Sobre mim</h2>
-  <div class="about">
-    <p>Sou estudante do 1º período de Ciência da Computação, construindo uma base sólida em segurança, cloud e tecnologia.</p>
-    <p>Busco um <b>estágio ou posição júnior</b> onde eu possa aplicar o que estou aprendendo e continuar crescendo na área.</p>
-    <ul class="stats">
-      <li><b>1º</b><span>período de CC</span></li>
-      <li><b>6</b><span>áreas de estudo</span></li>
-      <li><b>PE</b><span>Recife, Brasil</span></li>
-    </ul>
-  </div>
-</section>
+<main id="conteudo">
+<div class="pagina">
+  <h1>Construindo uma base sólida em segurança, cloud e tecnologia.</h1>
 
+  <section class="bloco">
+    <img class="retrato" src="https://avatars.githubusercontent.com/u/115325100?v=4" alt="Foto de Tiago Oliveira" width="460" height="460">
+    <div>
+      <h2>Sobre mim</h2>
+      <p>Sou estudante do 1º período de Ciência da Computação e moro em Recife.</p>
+      <p>Busco um estágio ou posição júnior onde eu possa aplicar o que estou aprendendo e continuar crescendo na área.</p>
+    </div>
+  </section>
+
+  <section class="bloco" id="trajetoria">
+    <h2>Trajetória de estudo</h2>
+    <div>
+      <h3>Ciência da Computação</h3>
+      <p>Estou no 1º período. Foi na cadeira de Sistemas Digitais que participei do <a href="projetos.html#noisy-light">Noisy Light</a>.</p>
+      <h3>Jornada em segurança</h3>
+      <p>Pratico laboratórios hands-on de Linux, redes, segurança web e pentest no TryHackMe.</p>
+      <p><a class="botao" href="https://tryhackme.com/p/tiago.o.emilio" target="_blank" rel="noopener">Ver perfil no TryHackMe</a></p>
+      <h3>Cloud e containers</h3>
+      <p>Estudo fundamentos de computação em nuvem na AWS, containers e deploy com Docker.</p>
+    </div>
+  </section>
+</div>
 </main>
 
-<footer>© <span id="year"></span> Tiago Oliveira · Sempre aprendendo 🚀</footer>
+<footer class="rodape">
+  <p>© <span id="year">2026</span> Tiago Oliveira. Sempre aprendendo.</p>
+  <nav aria-label="Redes e contato">
+    <a href="https://www.linkedin.com/in/tiagooemilio/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/TiagoOEmilio" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://tryhackme.com/p/tiago.o.emilio" target="_blank" rel="noopener">TryHackMe</a>
+    <a href="mailto:tiago.o.emilio@gmail.com">E-mail</a>
+  </nav>
+</footer>
 <script src="script.js"></script>
 </body>
 </html>
