@@ -33,6 +33,10 @@ p{max-width:62ch;text-wrap:pretty}
 .menu a{text-decoration:none;font-weight:500;padding:.45rem 0;border-bottom:3px solid transparent;transition:border-color .2s}
 .menu a:hover{border-color:var(--linha)}
 .menu a[aria-current]{border-color:var(--lilas)}
+.idioma{font:600 .9rem/1 var(--texto);color:inherit;background:none;border:1px solid var(--suave);border-radius:99px;padding:.5rem .8rem;white-space:nowrap;align-self:center;cursor:pointer;transition:background-color .2s,color .2s}
+.idioma:hover{background:var(--osso);color:var(--noite)}
+.idioma span{opacity:.6;font-weight:500}
+:lang(en) .idioma .en,:lang(pt) .idioma .pt{opacity:1;font-weight:700}
 
 /* Início */
 .hero{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:3rem;padding:5rem var(--margem) 6rem;background:radial-gradient(60% 90% at 45% 50%,#6733c4,transparent),linear-gradient(100deg,#1a0545,#5a1fbd 55%,#7430d9)}
@@ -87,11 +91,14 @@ p{max-width:62ch;text-wrap:pretty}
 .opcoes input:focus-visible+span{outline:3px solid var(--coral);outline-offset:3px}
 .hora{margin-top:1.1rem}
 .hora input{width:100%;height:28px;accent-color:var(--lilas)}
-.veredito{margin-top:1.1rem;padding-top:1.1rem;border-top:2px solid var(--ardosia);min-height:10.5rem}
+.veredito{margin-top:1.1rem;padding-top:1.1rem;border-top:2px solid var(--ardosia)}
 .veredito strong{display:block;font:600 2.2rem/1.1 var(--titulo);letter-spacing:-.04em;color:var(--lilas);transition:color .25s}
 .veredito[data-nivel=suspeito] strong{color:#f3b562}
 .veredito[data-nivel=critico] strong{color:var(--critico)}
 .veredito ul{margin:.6rem 0 0 1.1rem}
+.motivos{display:grid}
+.motivos ul{grid-area:1/1}
+.motivos .reserva{visibility:hidden}
 
 /* Páginas internas */
 .pagina{padding:3.5rem var(--margem) 9rem}
@@ -133,7 +140,8 @@ p{max-width:62ch;text-wrap:pretty}
 @media(max-width:560px){
   body{font-size:1rem}
   .topo{flex-direction:column;align-items:flex-start;padding-block:1.1rem .6rem}
-  .menu{width:100%;justify-content:space-between}
+  .menu{width:100%;justify-content:space-between;gap:.4rem;font-size:clamp(.82rem,4.2vw,1rem)}
+  .idioma{font-size:.85em;padding:.45rem .55rem}
   .pares{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){

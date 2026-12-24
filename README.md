@@ -28,7 +28,8 @@ Principais decisões de construção:
 - Estrutura com tags semânticas (`header`, `nav`, `main`, `section`, `article`, `footer`).
 - Layout organizado com Flexbox e Grid, adaptável a desktop e dispositivos móveis.
 - Paleta de cores definida por variáveis CSS: base quase preta, roxo e lilás como cores principais, coral nos detalhes, verde apenas na seção do SentinelaLog e bege da logo no card do Noisy Light.
-- Um único arquivo de estilos e um único arquivo de script compartilhados por todas as páginas.
+- Um arquivo de estilos e dois de script (`script.js` e `idioma.js`) compartilhados por todas as páginas.
+- Botão no menu para alternar entre português e inglês, com a escolha salva no navegador.
 - Texto alternativo na imagem de perfil e links externos com `rel="noopener"`.
 
 Estrutura de arquivos:
@@ -42,6 +43,8 @@ Estrutura de arquivos:
 ├── contato.html
 ├── style.css
 ├── script.js
+├── idioma.js
+├── img/
 └── README.md
 ```
 
