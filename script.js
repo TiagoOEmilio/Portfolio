@@ -44,5 +44,50 @@ if (simulador) {
   classificar();
 }
 
+// Rosa dos ventos: ao clicar em um link para outra página do site,
+// acelera o giro e só então troca de tela.
+const rosa = document.querySelector(".circulo svg");
+
+if (rosa) {
+  const DURACAO = 900, VELOCIDADE_MAXIMA = 180; // ms e multiplicador do giro lento
+  const giro = () => rosa.getAnimations().find(a => a.animationName === "girar");
+  let saindo = false;
+
+  const rosaVisivel = () => {
+    const { top, bottom } = rosa.getBoundingClientRect();
+    return bottom > 0 && top < innerHeight;
+  };
+
+  document.addEventListener("click", e => {
+    const link = e.target.closest('a[href*=".html"]');
+    if (!link || link.target === "_blank" || link.hasAttribute("aria-current")) return;
+    // Ctrl, Shift etc. continuam abrindo em outra aba ou janela
+    if (e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    if (saindo) return e.preventDefault();
+
+    const animacao = giro(); // não existe quando o usuário prefere menos movimento
+    if (!animacao || !rosaVisivel()) return;
+
+    e.preventDefault();
+    saindo = true;
+    const inicio = performance.now();
+    const acelerar = agora => {
+      if (!saindo) return;
+      const t = Math.min(1, Math.max(0, (agora - inicio) / DURACAO));
+      animacao.playbackRate = 1 + (VELOCIDADE_MAXIMA - 1) * t * t;
+      if (t < 1) requestAnimationFrame(acelerar);
+    };
+    requestAnimationFrame(acelerar);
+    setTimeout(() => { location.href = link.href; }, DURACAO);
+  });
+
+  // Ao voltar pelo navegador, a rosa retoma o giro lento
+  addEventListener("pageshow", () => {
+    saindo = false;
+    const animacao = giro();
+    if (animacao) animacao.playbackRate = 1;
+  });
+}
+
 // Ano do rodapé
 document.getElementById("year").textContent = new Date().getFullYear();

@@ -49,6 +49,6 @@ Estrutura de arquivos:
 
 - **HTML5:** estrutura e conteúdo das páginas.
 - **CSS3:** estilização, Flexbox, Grid, variáveis CSS, media queries e transições.
-- **JavaScript:** efeito de digitação na página inicial, animação de entrada das seções ao rolar a página (Intersection Observer) e atualização automática do ano no rodapé.
+- **JavaScript:** simulador de risco do SentinelaLog, rosa dos ventos que acelera ao trocar de página e atualização automática do ano no rodapé.
 - **Git e GitHub:** versionamento e hospedagem do código.
 - **Visual Studio Code:** editor utilizado no desenvolvimento.
